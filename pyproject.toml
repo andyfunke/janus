@@ -1,0 +1,12 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "andyfunke-janus"
+version = "0.2.1"
+description = "Compare rival explanations, preserve common obligations and select a discriminating observation."
+requires-python = ">=3.10"
+
+[tool.setuptools]
+packages = ["janus"]

@@ -1,0 +1,149 @@
+{
+  "case": "example/build@1",
+  "cut": "cut-1",
+  "receiver": "Inquisitor",
+  "choice": "Which evidence should the repair owner inspect?",
+  "root": "The installed application must start.",
+  "local": "Locate the first unsupported handoff.",
+  "scope": "closed",
+  "residual": "",
+  "depth": 0,
+  "budget": 4,
+  "steps": [
+    {
+      "id": "trace",
+      "receiver": "Galileo",
+      "effect": "Read the pinned endpoint contract.",
+      "operands": "release@1",
+      "prerequisites": "manifest@1",
+      "order": "first-read",
+      "authority": "read-only@1",
+      "recovery": "discard-copy"
+    },
+    {
+      "id": "producer",
+      "receiver": "Builder",
+      "effect": "Check the current production plan.",
+      "operands": "release@1",
+      "prerequisites": "manifest@1",
+      "order": "first-read",
+      "authority": "read-only@1",
+      "recovery": "discard-copy"
+    },
+    {
+      "id": "archive",
+      "receiver": "Packager",
+      "effect": "Compare staged export with the package.",
+      "operands": "release@1",
+      "prerequisites": "manifest@1",
+      "order": "first-read",
+      "authority": "read-only@1",
+      "recovery": "discard-copy"
+    },
+    {
+      "id": "launch",
+      "receiver": "Launcher",
+      "effect": "Read the declared invocation.",
+      "operands": "release@1",
+      "prerequisites": "manifest@1",
+      "order": "first-read",
+      "authority": "read-only@1",
+      "recovery": "discard-copy"
+    }
+  ],
+  "checks": [
+    {
+      "id": "export",
+      "cost": 1,
+      "allowed": true
+    },
+    {
+      "id": "correct-target",
+      "cost": 2,
+      "allowed": true
+    },
+    {
+      "id": "start",
+      "cost": 0,
+      "allowed": true
+    }
+  ],
+  "worlds": [
+    {
+      "id": "A",
+      "given": [
+        "no-export",
+        "right-target"
+      ],
+      "needs": [
+        "trace",
+        "producer"
+      ],
+      "predicts": {
+        "export": false,
+        "correct-target": true,
+        "start": false
+      }
+    },
+    {
+      "id": "B",
+      "given": [
+        "export",
+        "right-target"
+      ],
+      "needs": [
+        "trace",
+        "archive"
+      ],
+      "predicts": {
+        "export": true,
+        "correct-target": true,
+        "start": false
+      }
+    },
+    {
+      "id": "C",
+      "given": [
+        "export",
+        "wrong-target"
+      ],
+      "needs": [
+        "trace",
+        "launch"
+      ],
+      "predicts": {
+        "export": true,
+        "correct-target": false,
+        "start": false
+      }
+    },
+    {
+      "id": "D",
+      "given": [
+        "no-export",
+        "wrong-target"
+      ],
+      "needs": [
+        "trace",
+        "producer",
+        "launch"
+      ],
+      "predicts": {
+        "export": false,
+        "correct-target": false,
+        "start": false
+      }
+    }
+  ],
+  "observations": [
+    {
+      "id": "r1",
+      "case": "example/build@1",
+      "cut": "cut-1",
+      "origin": "launch-trace",
+      "check": "start",
+      "given": [],
+      "value": false
+    }
+  ]
+}

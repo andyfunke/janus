@@ -1,0 +1,70 @@
+{
+  "case": "example/retention@1",
+  "cut": "cut-1",
+  "receiver": "Jacquard",
+  "choice": "How long should approved drafts be retained?",
+  "root": "Preserve the owner's retention choice.",
+  "local": "Identify work independent of retention duration.",
+  "scope": "closed",
+  "residual": "",
+  "depth": 0,
+  "budget": 4,
+  "steps": [
+    {
+      "id": "format",
+      "receiver": "Writer",
+      "effect": "Describe the agreed draft format.",
+      "operands": "draft@1",
+      "prerequisites": "format@1",
+      "order": "first-read",
+      "authority": "read-only@1",
+      "recovery": "discard-copy"
+    },
+    {
+      "id": "short",
+      "receiver": "Writer",
+      "effect": "Prepare a seven-day proposal.",
+      "operands": "draft@1",
+      "prerequisites": "format@1",
+      "order": "first-read",
+      "authority": "read-only@1",
+      "recovery": "discard-copy"
+    },
+    {
+      "id": "long",
+      "receiver": "Writer",
+      "effect": "Prepare a 30-day proposal.",
+      "operands": "draft@1",
+      "prerequisites": "format@1",
+      "order": "first-read",
+      "authority": "read-only@1",
+      "recovery": "discard-copy"
+    }
+  ],
+  "checks": [],
+  "worlds": [
+    {
+      "id": "week",
+      "given": [
+        "seven"
+      ],
+      "needs": [
+        "format",
+        "short"
+      ],
+      "predicts": {}
+    },
+    {
+      "id": "month",
+      "given": [
+        "thirty"
+      ],
+      "needs": [
+        "format",
+        "long"
+      ],
+      "predicts": {}
+    }
+  ],
+  "observations": []
+}
