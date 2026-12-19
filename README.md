@@ -16,6 +16,10 @@ An inventory proves the builder produced no export. Inspecting the producer is n
 
 A missing inventory leaves the question unanswered. That single distinction changes the repair.
 
+## Maintenance
+
+The [operating specification](janus.md) is the source of truth for Janus. Report defects and propose changes in [this repository](https://github.com/andyfunke/janus/issues). Include a minimal sanitized packet, the revision used, and the expected and observed decisions.
+
 ## Run it
 
 From a checkout with Python 3.10+ and the standard library, run

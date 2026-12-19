@@ -1,5 +1,11 @@
 # Janus operating specification · 0.2.1
 
+## Maintenance authority
+
+This file in [andyfunke/janus](https://github.com/andyfunke/janus) governs Janus behavior. The [packet contract](skills/janus/CONTRACT.md) defines the wire format. Maintain the [agent skill](skills/janus/SKILL.md), Python implementation, examples and tests here alongside the specification. For a behavior change, record the intended result, add a test that exposes the difference, update the implementation and verify the complete suite before tagging a release.
+
+Consumers such as RHA record the exact Janus revision they use, their input bindings, and how they handle each return. Resolve historical decisions against the recorded revision. On upgrade, replay affected cases and record any changed obligations before adopting the new revision. File discrepancies here so downstream projects can reference a single resolution.
+
 ## Invocation
 
 Invoke Janus when two plausible answers change a duty, its recipient, or the evidence required to act. If the question is settled, perform the authorized work directly. If the difference is a human preference, identify what can proceed and return the smallest unresolved choice to its owner.
