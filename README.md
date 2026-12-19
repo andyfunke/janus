@@ -3,30 +3,30 @@
 > So I, the porter of the heavenly court, behold at once both East and West.
 > — Ovid, *Fasti* 1.140
 
-Janus lets the operator investigate every live alternative at once on a divergent tree instead of collapsing to one. It holds the open set of worlds, performs the work required by every survivor, and nominates the single observation that most cleanly splits the remainder.
+Janus lets the operator investigate every live alternative at once on a divergent tree instead of collapsing to one. It holds the open set of timelines, performs the work required by every survivor, and nominates the single observation that most cleanly splits the remainder.
 
-Competing hypotheses are not zero-sum. Several can remain open. The steps that appear in every world are executed now. The steps that appear in only some worlds are deferred until a discriminating observation removes the worlds that do not require them. The tree stays open until evidence prunes it.
+Competing hypotheses are not zero-sum. Several can stay open. The steps that appear in every timeline are executed now. The steps that appear in only some timelines are deferred until a discriminating observation removes the ones that do not require them. The tree stays open until evidence prunes it.
 
 ## Example
 
-A newly installed program fails to start. Four worlds remain:
+A newly installed program fails to start. Four divergent timelines exist:
 
 - A: the builder omitted the export
 - B: the archive lost it
 - C: the launcher points to the wrong target
 - D: both A and C
 
-| Evidence | Live worlds | Work required now | Next observation |
+| Evidence | Live timelines | Work required now | Next observation |
 |---|---|---|---|
 | Start failed | A, B, C, D | Read the contract | Did the builder export? |
 | Export confirmed absent | A, D | Read the contract and inspect the producer | Is the target correct? |
 | Inventory withdrawn | A, B, C, D | Read the contract | Did the builder export? |
 
-Withdrawing the inventory restores B and C. The shared work and the next probe both change. No world is discarded until the observation that eliminates it has been made.
+Withdrawing the inventory restores B and C. The shared work and the next probe both change. No timeline is discarded until the observation that eliminates it has been made.
 
 ## Operations
 
-The four public calls are `compare`, `consume`, `revise` and `refine`. The caller supplies the worlds, qualifies observations and owns execution. Janus returns the common work, the conditional work, and the highest-value probe (or abstains). The module runs offline.
+The four public calls are `compare`, `consume`, `revise` and `refine`. The caller supplies the timelines, qualifies observations and owns execution. Janus returns the common work, the conditional work, and the highest-value probe (or abstains). The module runs offline.
 
 ## Run it
 
@@ -40,7 +40,7 @@ Install with `python -m pip install .` in an isolated environment. The distribut
 
 ## Related methods
 
-[Triple Hecate](https://github.com/andyfunke/triple-hecate) expands the set of alternatives. [Trismegistus](https://github.com/andyfunke/trismegistus) challenges the resulting obligations in both directions. [Supergit](https://github.com/andyfunke/supergit) preserves the receipts needed to reopen a decision. None is a runtime dependency.
+[Triple Hecate](https://github.com/andyfunke/triple-hecate) expands the set of alternatives. [Trismegistus](https://github.com/andyfunke/trismegistus) challenges the resulting obligations in both directions. [Supergit](https://github.com/andyfunke/supergit) can preserve the receipts needed to reopen a decision. None is a runtime dependency.
 
 ## Specification
 
