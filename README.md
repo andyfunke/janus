@@ -3,27 +3,32 @@
 > So I, the porter of the heavenly court, behold at once both East and West.
 > — Ovid, *Fasti* 1.140
 
-Janus answers two questions when several explanations survive. **What must we do whichever one is true? What could we observe that would change what we do next?**
+Janus lets the operator investigate every live alternative at once on a divergent tree instead of collapsing to one. It holds the open set of worlds, performs the work required by every survivor, and nominates the single observation that most cleanly splits the remainder.
 
-Suppose a newly installed program fails to start. The builder may have omitted its export. The archive may have lost it. The launcher may point to the wrong target. Two faults can coexist.
+Competing hypotheses are not zero-sum. Several can remain open. The steps that appear in every world are executed now. The steps that appear in only some worlds are deferred until a discriminating observation removes the worlds that do not require them. The tree stays open until evidence prunes it.
 
-An inventory proves the builder produced no export. Inspecting the producer is now necessary in every surviving case. The launcher question stays open. Withdraw the inventory receipt and the archive explanation comes back.
+## Example
 
-| Evidence | Surviving cases | Shared work | Next observation |
+A newly installed program fails to start. Four worlds remain:
+
+- A: the builder omitted the export
+- B: the archive lost it
+- C: the launcher points to the wrong target
+- D: both A and C
+
+| Evidence | Live worlds | Work required now | Next observation |
 |---|---|---|---|
 | Start failed | A, B, C, D | Read the contract | Did the builder export? |
 | Export confirmed absent | A, D | Read the contract and inspect the producer | Is the target correct? |
 | Inventory withdrawn | A, B, C, D | Read the contract | Did the builder export? |
 
-A missing inventory leaves the question unanswered. That single distinction changes the repair.
+Withdrawing the inventory restores B and C. The shared work and the next probe both change. No world is discarded until the observation that eliminates it has been made.
 
-## Maintenance
+## Operations
 
-The [operating specification](janus.md) is the source of truth for Janus. Report defects and propose changes in [this repository](https://github.com/andyfunke/janus/issues). Include a minimal sanitized packet, the revision used, and the expected and observed decisions.
+The four public calls are `compare`, `consume`, `revise` and `refine`. The caller supplies the worlds, qualifies observations and owns execution. Janus returns the common work, the conditional work, and the highest-value probe (or abstains). The module runs offline.
 
 ## Run it
-
-From a checkout with Python 3.10+ and the standard library, run
 
 ```sh
 python -m janus examples/build.json
@@ -31,12 +36,16 @@ python -m janus examples/no-export.json
 python -m unittest discover -s tests
 ```
 
-For library use install with `python -m pip install .` in an isolated environment. The distribution is `andyfunke-janus` and imports as `janus`. Avoid combining it with unrelated packages that use the same import name.
-
-Read the [operating specification](janus.md), [agent skill](skills/janus/SKILL.md) and [packet contract](skills/janus/CONTRACT.md). The four public operations are compare, consume, revise and refine. The caller supplies the cases, qualifies observations and owns execution. The module runs offline.
+Install with `python -m pip install .` in an isolated environment. The distribution is `andyfunke-janus` and imports as `janus`.
 
 ## Related methods
 
-[Triple Hecate](https://github.com/andyfunke/triple-hecate) can expand the alternatives. [Trismegistus](https://github.com/andyfunke/trismegistus) can challenge the resulting obligations in both directions. [Supergit](https://github.com/andyfunke/supergit) can preserve the evidence needed to reopen a decision. None is a runtime dependency.
+[Triple Hecate](https://github.com/andyfunke/triple-hecate) expands the set of alternatives. [Trismegistus](https://github.com/andyfunke/trismegistus) challenges the resulting obligations in both directions. [Supergit](https://github.com/andyfunke/supergit) preserves the receipts needed to reopen a decision. None is a runtime dependency.
 
-The operating conventions draw on Andy Funke’s [Triple Hecate](https://github.com/andyfunke/triple-hecate) under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/), adapted here for conditional comparison. This standalone edition packages the Janus 0.2.1 comparison logic with generic examples and executable checks.
+## Specification
+
+Operational doctrine: [`janus.md`](janus.md)  
+Packet contract: [`skills/janus/CONTRACT.md`](skills/janus/CONTRACT.md)  
+Agent skill: [`skills/janus/SKILL.md`](skills/janus/SKILL.md)
+
+Report defects and propose changes in [this repository](https://github.com/andyfunke/janus/issues). Include a minimal sanitized packet, the revision used, and the expected and observed decisions.
