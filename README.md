@@ -1,6 +1,7 @@
 # Janus
 
-> Bury an explanation before its time and it will write your next repair.
+> So I, the porter of the heavenly court, behold at once both East and West.
+> — Ovid, *Fasti* 1.140
 
 Janus answers two questions when several explanations survive. **What must we do whichever one is true? What could we observe that would change what we do next?**
 
