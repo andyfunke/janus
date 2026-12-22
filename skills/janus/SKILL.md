@@ -37,3 +37,5 @@ Bind returns to current parent and saved occurrence. Preserve late history. Prom
 
 Only humans settle intent or permission. Never infer consent or retry an uncertain effect before host reconciliation. Give one useful finding in the user’s words. Cite decision, revision, evidence, survivors, gaps, shared work, barriers, receiver, acceptance test, root duty and reopening trigger. Offer at most one check or minimal owner question. Keep the input. Codex records opportunities and outcomes.
 
+## CC-01.1 · Convergence recovery
+Return the supported distinction, survivors and deciding observation or hold to Horus for the saved crossing. Preserve caller, attempt, evidence and program. Surviving rivals alone cannot authorize construction.
