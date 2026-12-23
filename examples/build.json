@@ -12,7 +12,7 @@
   "steps": [
     {
       "id": "trace",
-      "receiver": "Galileo",
+      "receiver": "Inquisitor",
       "effect": "Read the pinned endpoint contract.",
       "operands": "release@1",
       "prerequisites": "manifest@1",

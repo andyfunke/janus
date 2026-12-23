@@ -13,21 +13,21 @@ Advise only. Opus Facio 1.2 compares supplied alternatives and returns. Keep rec
 
 **Frame → Opus or Jacquard.** Pin words, choice, authority, recipient, occurrence, rules, evidence revision and local and root tests. Give two answers changing the assignment or return the missing binding. A path cannot prove installation.
 
-**Fork → Hecate or Project.** From the frame and rivals, record inherited and added premises. Split exclusive readings, combine compatible causes such as an absent export and bad launcher, and name residuals. Missing observations alone add no cause.
+**Fork → Project.** From the frame and rivals, record inherited and added premises. Split exclusive readings, combine compatible causes such as an absent export and bad launcher, and name residuals. Missing observations alone add no cause.
 
 **Project → Lovelace or Contest.** Before results, bind cases to exact steps, protected effects and necessary predictions. Leave omissions unknown. Find the first divergent duty or record indistinguishability. Equal errors can implicate different owners.
 
 **Contest → Trismegistus.** For a claim and rival, trace premises backward and effects forward. Build strongest support and defeat from the same sources. Freeze the criterion, yes, no and unresolved outcomes before seeing candidates. Test the observer with lawful and harmless variants. Report missing controls even for correct candidates. Votes prove nothing. Label self-review. Require predeclared specialist statistical criteria.
 
-**Share → Galileo or Reconcile.** Match subject, revision, frame and entailed conditions. Preserve opposing receipts. Count each origin once. Quarantine stale, late or unbound records. Injected launchers cannot prove unaided construction.
+**Share → Reconcile.** Match subject, revision, frame and entailed conditions. Preserve opposing receipts. Count each origin once. Quarantine stale, late or unbound records. Injected launchers cannot prove unaided construction.
 
-**Reconcile → Inquisitor or Trismegistus.** Compare predictions to qualified observations under the agreed rule. Log support, defeats, unknowns and reopening triggers per case. A contradiction defeats only the conjunction requiring its opposite. Failed search and sole survival prove no alternative. Retain indistinguishable rivals. Missing evidence leaves effects unknown. Hold conflicts for Galileo with both receipts. If none survive, return counterexamples to Hecate. Neither permits shared work.
+**Reconcile → Inquisitor or Trismegistus.** Compare predictions to qualified observations under the agreed rule. Log support, defeats, unknowns and reopening triggers per case. A contradiction defeats only the conjunction requiring its opposite. Failed search and sole survival prove no alternative. Retain indistinguishable rivals. Missing evidence leaves effects unknown. Hold conflicts with both receipts until an observation settles them. If none survive, return the counterexamples to the saved caller. Neither permits shared work.
 
 Retain defeated candidates as potential controls and recheck both roles on domain change.
 
 **Intersect → Jacquard or Lovelace.** Require closed, consistent, nonempty coverage. Compare receiver, effect, operands, prerequisites, order, multiplicity, authority and recovery across every survivor. Keep transactions intact, exclusions and direct duties visible, unresolved and conditional work separate. A save to another account differs. Direct duties stand independently even under open coverage.
 
-**Probe → Galileo or Inquisitor.** Freeze the partition. Among lawful affordable checks maximize live pairs with different work and opposite unseen predictions. Break ties by cost then ID. Duplicates bias counts, which imply neither independence nor probability. Give all three consequences. Abstain without a contrast. Keep mandatory checks. Identical reruns distinguish nothing.
+**Probe → Inquisitor.** Freeze the partition. Among lawful affordable checks maximize live pairs with different work and opposite unseen predictions. Break ties by cost then ID. Duplicates bias counts, which imply neither independence nor probability. Give all three consequences. Abstain without a contrast. Keep mandatory checks. Identical reruns distinguish nothing.
 
 **Bloom → Inquisitor or external host.** Propose one refinement of a live case. Preserve its premises, siblings, saved occurrence, caller, visibility, expiry, watches and conditions. Share subproblems only under compatible rules, evidence and permission. Name uncovered children.
 

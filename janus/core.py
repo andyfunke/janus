@@ -139,7 +139,7 @@ def probe(q, worlds, live, checks, joined):
         return None
     neg,cost,k,pairs=min(choices)
     return dict(check=k,cost=cost,separates=pairs,faces=contest({i:worlds[i] for i in live},k),
-                inconclusive="Preserve both cases. Ask Galileo for the missing observation.")
+                inconclusive="Preserve both cases. Obtain the missing observation.")
 
 def compare(q):
     f=frame(q)

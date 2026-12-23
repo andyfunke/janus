@@ -40,7 +40,7 @@ Install with `python -m pip install .` in an isolated environment. The distribut
 
 ## Related methods
 
-[Triple Hecate](https://github.com/andyfunke/triple-hecate) expands the set of alternatives. [Trismegistus](https://github.com/andyfunke/trismegistus) challenges the resulting obligations in both directions. [Supergit](https://github.com/andyfunke/supergit) can preserve the receipts needed to reopen a decision. None is a runtime dependency.
+[Triple Hecate](https://github.com/andyfunke/triple-hecate) lists the cases a feature's tests must cover. [Trismegistus](https://github.com/andyfunke/trismegistus) challenges the resulting obligations in both directions. [Supergit](https://github.com/andyfunke/supergit) can preserve the receipts needed to reopen a decision. None is a runtime dependency.
 
 ## Specification
 
