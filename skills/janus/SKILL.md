@@ -39,3 +39,10 @@ Only humans settle intent or permission. Never infer consent or retry an uncerta
 
 ## CC-01.1 · Convergence recovery
 Return the supported distinction, survivors and deciding observation or hold to Horus for the saved crossing. Preserve caller, attempt, evidence and program. Surviving rivals alone cannot authorize construction.
+
+## CC-01.2 · Live comparison
+When rivals can be run, nothing decides to split. Every rival is alive from the start and rides on one shared run. It leaves only at its own step, and only when that step gives another value there. Rivals that leave with the same state travel as one branch, and one whose state is right again rejoins. So no evidence threshold triggers a fork, no work is done twice and nothing is composed again from scratch.
+
+**Sieve.** All trees share one set of living rivals. Whatever tree separates a rival strikes it off for all of them, so the whole can close when no single tree does. Trees throw blind as long as a tree halves what is left. Then each survivor gets a search of its own. The number of trees at work is the number of idle processors, never a number of attempts.
+
+**Four returns.** `told`: a run separates it, and the run is the witness. `proven`: every input there is gives the same. `same`: it is the same in every kind of state, closed and listed by name. `open`: go to the switch between the two Testgens with the row, the survivors and what was tried. Only `open` holds the release. The program is Legis `enclosure.py`; call Janus's judgment only for rivals that cannot be run.

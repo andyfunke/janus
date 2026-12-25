@@ -73,3 +73,16 @@ For a decision receipt, bind the commission, saved occurrence, caller, snapshot,
 An external reviewer can consume one finding through a reference to the comparison packet. A lawful host validates cancellation, exact receipt identity, current authority, applicability, protected effects, reservations, delivery and consumer acknowledgment before any state change. A changed observation requires a new cut. Re-admit unchanged evidence under that cut only with an explicit applicability record back to the original receipt. Preserve stale inputs separately.
 
 The reference assumes trusted normalization. It does not authenticate the host, infer statistical significance, identify semantic aliases or certify completeness. The examples use short local IDs in place of a real evidence registry. Run `python -m janus examples/build.json` from the repository root to inspect the return.
+
+## Live comparison
+
+The limits above belong to a prepared packet: a finite table a caller submits to `compare`. They do not bound rivals that can be run. For those the host calls Legis `enclosure.py`, which has no limit on rivals, runs, trees or time, and no threshold for a split.
+
+| Binding | Meaning |
+|---|---|
+| rival | One wrong version of a row: the step it changes and the other code there, or a whole module when it changes more than one. |
+| `Sieve.feed(run)` | One shared run past every living rival. Returns those it separates. |
+| `enclose(rows, rivals, cases)` | Runs until the sieve is empty of rivals that are not settled. Returns the runs and an ending for every rival: `told` or `same`. |
+| `prove(rows, rivals, found)` | Turns `same` into `proven`, or into `told` with one more run. Nothing waits for it. |
+
+A search that is cut off leaves its runs and its living rivals. Those rivals are `open`, never lost. A `same` is not a proof and is always reported by name.
