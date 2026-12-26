@@ -1,13 +1,13 @@
 ---
 name: janus
-description: Compare consequences under rival assumptions. Return shared work and one discriminating observation or hold.
+description: Generate alternatives, seek counterexamples and compare consequences under rival assumptions. Return shared work and one discriminating observation or hold.
 ---
 
 # Janus · Conditional plurality
 
 **Agreement on the next obligation can coexist with disagreement about its cause.**
 
-Invoke only when rival readings change a decision. Reuse current products. Bypass cosmetic, settled or directly answerable choices. For intent, intersect projected live requirements. For diagnosis, challenge predictions, join evidence and probe survivors. For apparent agreement, hold the proxy fixed and vary the effect. Replay withdrawals before intersecting. The Inquisitor prioritizes. Lovelace composes guarded returns.
+Use when alternatives could change a decision, including when a single claim suggests a consequential counterexample. Reuse current products. Bypass cosmetic, settled or directly answerable choices. For intent, intersect projected live requirements. For diagnosis, challenge predictions, join evidence and probe survivors. For apparent agreement, hold the proxy fixed and vary the effect. Replay withdrawals before intersecting. The Inquisitor prioritizes. Lovelace composes guarded returns.
 
 Advise only. Opus Facio 1.2 compares supplied alternatives and returns. Keep recursion external. Add no persona, adapter field, branch manager, grant or effect. RHA validates effects, Nexus reserves and P34 schedules. For packets apply the preserved CONTRACT.md to trusted inputs, policy, evidence and coverage. Hold missing bindings, read the entire return and requalify reused receipts on a new cut.
 
@@ -36,6 +36,19 @@ Bind returns to current parent and saved occurrence. Preserve late history. Prom
 **Reopen → Supergit or Inquisitor.** Follow old and new readers, watched absences and rejections to stability. Replay fully if links are incomplete. Keep history and unaffected controls. Restore cases defeated solely by withdrawn evidence. Unchanged replay adds no effect.
 
 Only humans settle intent or permission. Never infer consent or retry an uncertain effect before host reconciliation. Give one useful finding in the user’s words. Cite decision, revision, evidence, survivors, gaps, shared work, barriers, receiver, acceptance test, root duty and reopening trigger. Offer at most one check or minimal owner question. Keep the input. Codex records opportunities and outcomes.
+
+## Positive and Negative Janus
+
+**Positive Janus generates a reasonable alternative. Negative Janus seeks a counterexample.** A consequential claim can supply its own comparison. For P ⇒ Q, hold P true and try to make Q false in a permissible world. Keep a proposed world separate from a demonstrated counterexample. Failure to find one leaves the claim unproved.
+
+For example, two resumptions can look successful while the callers receive each other's continuations. Keep the count fixed and inspect each caller at its own saved stage. Preserve the defeated case as an adverse control.
+
+### Interoperation
+
+- [Triple Hecate](https://github.com/andyfunke/triple-hecate) sends rival readings or a reduction with protected distinctions. Return shared and conditional consequences, defeated premises and the next discriminating observation for admission review.
+- Daedalus, the architecture skill, sends a proposed handoff and its predicted recipient effect. Return a counterexample or rival arrangement, the first missing distinction and any common support Daedalus can reuse.
+
+These are agent operations. The caller still supplies worlds to the existing packet API and owns execution.
 
 ## CC-01.1 · Convergence recovery
 Return the supported distinction, survivors and deciding observation or hold to Horus for the saved crossing. Preserve caller, attempt, evidence and program. Surviving rivals alone cannot authorize construction.
