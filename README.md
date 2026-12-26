@@ -42,6 +42,19 @@ Install with `python -m pip install .` in an isolated environment. The distribut
 
 [Triple Hecate](https://github.com/andyfunke/triple-hecate) lists the cases a feature's tests must cover. [Trismegistus](https://github.com/andyfunke/trismegistus) challenges the resulting obligations in both directions. [Supergit](https://github.com/andyfunke/supergit) can preserve the receipts needed to reopen a decision. None is a runtime dependency.
 
+## Positive and Negative Janus
+
+**Positive Janus generates a reasonable alternative. Negative Janus seeks a counterexample.** A consequential claim can supply its own comparison. For P ⇒ Q, hold P true and try to make Q false in a permissible world. Keep a proposed world separate from a demonstrated counterexample. Failure to find one leaves the claim unproved.
+
+For example, two resumptions can look successful while the callers receive each other's continuations. Keep the count fixed and inspect each caller at its own saved stage. Preserve the defeated case as an adverse control.
+
+### Interoperation
+
+- [Triple Hecate](https://github.com/andyfunke/triple-hecate) sends rival readings or a reduction with protected distinctions. Return shared and conditional consequences, defeated premises and the next discriminating observation for admission review.
+- Daedalus, the architecture skill, sends a proposed handoff and its predicted recipient effect. Return a counterexample or rival arrangement, the first missing distinction and any common support Daedalus can reuse.
+
+These are agent operations. The caller still supplies worlds to the existing packet API and owns execution.
+
 ## Specification
 
 Operational doctrine: [`janus.md`](janus.md)  
